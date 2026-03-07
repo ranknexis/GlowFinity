@@ -14,7 +14,7 @@ export default function Reviews() {
     {
       name: "তানিয়া আক্তার",
       location: "চট্টগ্রাম",
-      text: "বগলের কালো দাগ নিয়ে অনেক চিন্তিত ছিলাম। GlowFinity ব্যবহারে আমার সেই চিন্তা দূর হয়েছে। ধন্যবাদ!",
+      text: "বগলের কালো দাগ নিয়ে অনেক চিন্তিত ছিলাম। Olissia black out whitening body lotion ব্যবহারে আমার সেই চিন্তা দূর হয়েছে। ধন্যবাদ!",
       rating: 5
     },
     {

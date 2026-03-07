@@ -158,12 +158,12 @@ export default function CheckoutForm() {
 
           <div className="space-y-4 mb-8">
              <div className="flex items-start gap-4">
-                <div className="w-16 h-20 bg-gray-50 rounded-lg relative overflow-hidden">
+                <div className="w-24 h-32 bg-gray-50 rounded-xl relative overflow-hidden border border-gray-100 shadow-sm">
                    <Image 
                      src="/images/black_out_lotion.png" 
                      alt="Product" 
                      fill 
-                     className="object-contain p-1"
+                     className="object-contain hover:scale-110 transition-transform duration-300"
                    />
                 </div>
                 <div className="flex-1">
